@@ -1,0 +1,9 @@
+---
+rust_components:
+  - { component: clippy, binary: cargo-clippy }
+  - { component: rustfmt, binary: rustfmt }
+  - { component: rust-analyzer, binary: rust-analyzer }
+rust_cargo_tools:
+  - { crate: cargo-binstall, binary: cargo-binstall }
+  - { crate: cargo-deny, binary: cargo-deny }
+  - { crate: commitlint-rs, binary: commitlint }

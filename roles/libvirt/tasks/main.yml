@@ -9,6 +9,7 @@
       - virt-top
       - libguestfs-tools
       - virt-manager
+      - virt-viewer
     state: present
   become: true
 

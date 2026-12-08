@@ -1,5 +1,5 @@
 ---
 - name: Install
   community.general.flatpak:
-    name: io.m51.gelly
+    name: io.m51.Gelly
     state: present

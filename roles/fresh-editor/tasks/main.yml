@@ -1,0 +1,15 @@
+---
+- name: Fresh | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: sinelaw
+    repo: fresh
+    token: "{{ github_token }}"
+  register: fresh_editor_release
+
+- name: Fresh | Install
+  ansible.builtin.package:
+    disable_gpg_check: true
+    name: "https://github.com/sinelaw/fresh/releases/download/{{ fresh_editor_release.tag }}/fresh-editor-{{ fresh_editor_release.tag[1:] }}-1.x86_64.rpm"
+    state: present
+  become: true

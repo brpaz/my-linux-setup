@@ -1,0 +1,6 @@
+---
+- name: Go tools | Install
+  ansible.builtin.command:
+    cmd: "go install {{ item.package }}@latest"
+    creates: "{{ ansible_facts.env.HOME }}/go/bin/{{ item.binary }}"
+  loop: "{{ golang_tools }}"

@@ -52,7 +52,6 @@
     - { role: firewall, tags: [networking, firewall] }
     - { role: iplookup, tags: [iplookup, networking] }
     - { role: protonvpn, tags: [protonvpn, networking] }
-    - { role: cloudflare-warp, tags: [cloudflare-warp, networking] }
     - { role: speedtest, tags: [networking, speedtest] }
     - { role: tailscale, tags: [tailscale, networking] }
     - { role: wireshark, tags: [wireshark, networking] }
@@ -163,7 +162,6 @@
     - { role: scramble, tags: [scramble, flatpak, multimedia] }
     - { role: tsukimi, tags: [tsukimi, jellyfin, multimedia] }
     - { role: mimick, tags: [mimick, flatpak, multimedia]}
-    - { role: bluerecorder, tags: [bluerecorder, flatpak, multimedia] }
 
     # # # =============================================
     # # # Multimedia (Other)
@@ -185,6 +183,7 @@
     - { role: pigment, tags: [pigment, graphics_design, flatpak] }
     - { role: satty, tags: [satty, graphics_design] }
     - { role: grim, tags: [grim, graphics_design] }
+    - { role: swayimg, tags: [swayimg, graphics_design] }
     - { role: defuse, tags: [defuse, graphics_design] }
 
     # =============================================
@@ -192,8 +191,8 @@
     # =============================================
     - { role: git, tags: [git, dev] }
     - { role: github-cli, tags: [github-cli, github, dev] }
+    - { role: glab, tags: [glab, github, dev] }
     - { role: docker, tags: [docker, dev] }
-    - { role: podman, tags: [podman, dev] }
     - { role: pods, tags: [pods, dev, flatpak] }
     - { role: java, tags: [java, dev, programming-language] }
     - { role: node, tags: [node, dev, programming-language] }
@@ -202,6 +201,7 @@
     - { role: golang, tags: [golang, dev, programming-language] }
     - { role: rust, tags: [rust, dev, programming-language] }
     - { role: vim, tags: [vim, dev] }
+    - { role: fresh-editor, tags: [fresh-editor, dev, github] }
     - { role: awscli, tags: [awscli, cli, dev] }
     - { role: ctop, tags: [ctop, dev, docker] }
     - { role: sqlite, tags: [sqlite, dev, cli] }
@@ -342,7 +342,6 @@
     - { role: systemd, tags: [systemd, utilities, screenshot] }
     - { role: solaar, tags: [solaar, utilities] }
     - { role: openlogi, tags: [openlogi, utilities, github] }
-    - { role: weather, tags: [weather, utilities] }
     - { role: mission-center, tags: [mission-center, utilities] }
     - { role: mainmenu, tags: [mainmenu, utilities] }
     - { role: authenticator, tags: [authenticator, utilities] }
@@ -355,7 +354,6 @@
     - { role: yubikey-manager, tags: [yubikey-manager, utilities, security] }
     - { role: yubico-authenticator, tags: [yubico-authenticator, utilities, security, flatpak] }
     - { role: calligraphy, tags: [calligraphy, utilities, flatpak] }
-    - { role: papers, tags: [calligraphy, utilities, flatpak] }
     - { role: frog, tags: [frog, utilities, flatpak] }
     - { role: asciidraw, tags: [asciidraw, utilities, flatpak] }
     - { role: kepubify, tags: [kepubify, utilities, github] }

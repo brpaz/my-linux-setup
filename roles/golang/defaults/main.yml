@@ -1,2 +1,9 @@
 ---
 golang_package: golang
+golang_tools:
+  - { package: github.com/air-verse/air, binary: air }
+  - { package: github.com/go-delve/delve/cmd/dlv, binary: dlv }
+  - { package: golang.org/x/tools/gopls, binary: gopls }
+  - { package: golang.org/x/tools/cmd/goimports, binary: goimports }
+  - { package: github.com/a-h/templ/cmd/templ, binary: templ }
+  - { package: github.com/brpaz/go-test-html-report/cmd/go-test-html-report, binary: go-test-html-report }

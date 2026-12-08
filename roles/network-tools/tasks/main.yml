@@ -8,5 +8,7 @@
       - nmap
       - iftop
       - tcpdump
+      - nmap-ncat
+      - wireguard-tools
     state: present
   become: true

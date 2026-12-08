@@ -1,4 +1,0 @@
-- name: Install
-  community.general.flatpak:
-    name: sa.sy.bluerecorder
-    state: present

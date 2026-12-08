@@ -55,7 +55,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 * [Drawio](https://github.com/jgraph/drawio-desktop) - Create flowcharts, process diagrams, org charts, UML, ER diagrams, network diagrams and much more.
 * [Reefgraph](https://github.com/brpaz/reefgraph) - Visual WYSIWYG editor for Mermaid diagrams, built with GTK4 and LibAdwaita.
 * [Libreoffice](https://libreoffice.org) - Office suite.
-* [Papers](https://flathub.org/apps/org.gnome.Papers) - A document viewer for the GNOME desktop. You can view, search or annotate documents in many different formats.
 * [Remembrance](https://flathub.org/apps/details/io.github.dgsasha.Remembrance) - Set reminders for anything you need help remembering.
 * [Xournal++](https://flathub.org/apps/com.github.xournalpp.xournalpp) - Xournal++ is a hand note-taking software written in C++ with the target of flexibility, functionality and speed.
 * [Eloquent](https://flathub.org/apps/re.sonny.Eloquent) - Eloquent is a proofreading software for English, Spanish, French, German, Portuguese, Polish, Dutch, and more than 20 other languages.
@@ -75,7 +74,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 * [Convey](https://flathub.org/en/apps/net.donnybeelo.Convey) - Email client.
 * [Chromium](https://www.chromium.org/getting-involved/download-chromium/) - My secondary browser.
 * [Brave Browser](https://brave.com/) - Browse privately. Search privately. And ditch Big Tech.
-* [Connections](https://flathub.org/apps/details/org.gnome.Connections) - View and use other desktops
 * [Slack](https://slack.com) - Official Slack application.
 * [WebCord](https://flathub.org/en/apps/io.github.spacingbat3.webcord) - Web-based Discord client
 * [Karere](https://flathub.org/en/apps/io.github.tobagin.karere) - Unofficial WhatsApp Web Desktop client.
@@ -172,7 +170,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 * [Blender](https://flathub.org/apps/org.blender.Blender) - Free and open source 3D creation suite.
 * [Gelly](https://github.com/Fingel/gelly) - A native music client for Jellyfin and Navidrome/Subsonic.
 * [Tsukimi](https://flathub.org/apps/moe.tsuna.tsukimi) - A simple third-party Jellyfin client.
-* [BlueRecorder](https://flathub.org/apps/sa.sy.bluerecorder) - A simple audio/screen recorder for GNOME.
 * [Sound Recorder](https://flathub.org/apps/org.gnome.SoundRecorder) - A simple and modern sound recorder for GNOME.
 * [Spotube](https://flathub.org/apps/com.github.KRTirtho.Spotube) - An open-source, cross-platform Spotify client that doesn't require Premium.
 * [Komikku](https://flathub.org/apps/info.febvre.Komikku) - Read manga and comics from various online sources.
@@ -256,7 +253,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 - [Kiwix](https://flathub.org/apps/org.kiwix.desktop) - Offline reader for Wikipedia and other web content, packaged as ZIM files.
 - [LocalSend](https://flathub.org/apps/org.localsend.localsend_app) - Free, open-source app to securely share files and messages with nearby devices, no internet required.
 - [Overstride](https://flathub.org/apps/io.github.kaii_lb.overskride) - A modern Bluetooth manager for GNOME (Overskride).
-- [GNOME Weather](https://flathub.org/apps/org.gnome.Weather) - Access current weather conditions and forecasts.
 - [Stencil](https://flathub.org/apps/me.fouquet.Stencil) - Batch file renamer: build a rename queue from stackable operations with live preview.
 - [Tactics](https://flathub.org/apps/io.gitlab.leesonwai.Tactics) - Build and share football/soccer lineups and formations.
 - [Libvirt / virt-manager](https://virt-manager.org/) - Toolchain (libvirt, QEMU/KVM, virt-manager) for managing local virtual machines.

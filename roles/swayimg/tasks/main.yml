@@ -1,0 +1,6 @@
+---
+- name: Swayimg | Install
+  ansible.builtin.package:
+    name: swayimg
+    state: present
+  become: true

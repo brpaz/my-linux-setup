@@ -1,6 +1,6 @@
 ---
-- name: Feh Image viewer
+- name: glab | Install
   ansible.builtin.package:
-    name: feh
+    name: glab
     state: present
   become: true

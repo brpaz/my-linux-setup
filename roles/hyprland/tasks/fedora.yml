@@ -9,6 +9,8 @@
   ansible.builtin.package:
     name:
       - hyprland
+      - wtype
+      - wlrctl
       - hyprlock
       - hypridle
       - hyprpaper

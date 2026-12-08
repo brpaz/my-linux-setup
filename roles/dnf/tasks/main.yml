@@ -22,6 +22,7 @@
       - iotop
       - tree
       - figlet
+      - ncdu
       - nautilus-open-any-terminal
     state: present
   become: true

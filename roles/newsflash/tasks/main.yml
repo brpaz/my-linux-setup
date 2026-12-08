@@ -1,5 +1,5 @@
 ---
 - name: NewsFlash
   community.general.flatpak:
-    name: com.gitlab.newsflash
+    name: io.gitlab.news_flash.NewsFlash
     state: present

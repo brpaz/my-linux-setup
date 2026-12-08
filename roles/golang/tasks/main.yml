@@ -10,3 +10,6 @@
 
 - name: Include golangci-lint tasks
   ansible.builtin.include_tasks: golangci-lint.yml
+
+- name: Include Go tools tasks
+  ansible.builtin.include_tasks: tools.yml

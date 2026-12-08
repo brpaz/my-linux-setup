@@ -11,3 +11,15 @@
       - "{{ setup_dir }}/rustup-init.sh"
       - -y
     creates: "{{ ansible_facts.env.HOME }}/.cargo/bin/rustup"
+
+- name: Rustup components | Install
+  ansible.builtin.command:
+    cmd: "{{ ansible_facts.env.HOME }}/.cargo/bin/rustup component add {{ item.component }}"
+    creates: "{{ ansible_facts.env.HOME }}/.cargo/bin/{{ item.binary }}"
+  loop: "{{ rust_components }}"
+
+- name: Cargo tools | Install
+  ansible.builtin.command:
+    cmd: "{{ ansible_facts.env.HOME }}/.cargo/bin/cargo install {{ item.crate }}"
+    creates: "{{ ansible_facts.env.HOME }}/.cargo/bin/{{ item.binary }}"
+  loop: "{{ rust_cargo_tools }}"
