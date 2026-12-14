@@ -5,6 +5,12 @@
     state: directory
     mode: "0755"
 
+- name: Create failure notification unit template
+  ansible.builtin.template:
+    dest: "{{ ansible_facts.env.HOME }}/.config/systemd/user/notify-failure@.service"
+    src: notify-failure@.service.j2
+    mode: "0644"
+
 - name: Create screenshots cleanup unit files
   ansible.builtin.template:
     dest: "{{ ansible_facts.env.HOME }}/.config/systemd/user/{{ item }}"

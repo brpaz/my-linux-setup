@@ -22,7 +22,7 @@
 ##
 ## Remove the leading # first to enable this; lines starting with # are ignored.
 
-server_names = ['cloudflare', 'quad9']
+server_names = [{% for name in dns_dnscrypt_servers %}'{{ name }}'{{ ', ' if not loop.last }}{% endfor %}]
 
 ## List of local addresses and ports to listen to. Can be IPv4 and/or IPv6.
 ## Example with both IPv4 and IPv6:

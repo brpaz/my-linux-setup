@@ -1,0 +1,5 @@
+---
+- name: Moonlight
+  community.general.flatpak:
+    name: com.moonlight_stream.Moonlight
+    state: present

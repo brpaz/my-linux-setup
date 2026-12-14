@@ -1,11 +1,4 @@
 ---
-- name: Add YUM repository
-  ansible.builtin.yum_repository:
-    baseurl: https://download.opensuse.org/repositories/home:TheLocehiliosan:yadm/Fedora_41/home:TheLocehiliosan:yadm.repo
-    description: YADM Repository
-    name: yadm
-  when: ansible_facts['os_family'] == 'RedHat'
-
 - name: Install YADM
   ansible.builtin.package:
     name: yadm

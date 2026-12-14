@@ -1,0 +1,15 @@
+---
+- name: B2 CLI | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: Backblaze
+    repo: B2_Command_Line_Tool
+    token: "{{ github_token }}"
+  register: b2_release
+
+- name: B2 CLI | Install
+  ansible.builtin.get_url:
+    url: "https://github.com/Backblaze/B2_Command_Line_Tool/releases/download/{{ b2_release.tag }}/b2-linux"
+    dest: "{{ bin_dir }}/b2"
+    mode: a+x
+  become: true

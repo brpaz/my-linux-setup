@@ -15,7 +15,7 @@
     mode: a+x
   become: true
 
-# zellij-cleanup itself is deployed via dotfiles to ~/bin/zellij-cleanup
+# zellij-cleanup itself is deployed via dotfiles to ~/.local/bin/zellij-cleanup
 - name: Create zellij-cleanup systemd unit files
   ansible.builtin.template:
     dest: "{{ ansible_facts.env.HOME }}/.config/systemd/user/{{ item }}"

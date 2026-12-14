@@ -103,7 +103,8 @@ In this section will be listed all the Graphical Applications. A separate sectio
 - [Instagram](https://www.instagram.com/) - Instagram is a photo and video sharing app that allows you to share your life with friends and family.
 - [Mermaid Editor](https://mermaid-js.github.io/mermaid-live-editor/) - Mermaid Editor is a web-based tool for creating diagrams and flowcharts using a simple text-based syntax.
 - [Dozzle](https://dozzle.dev/) - Dozzle is a real-time log viewer for Docker containers.
-- [Open WebUI](https://openwebui.com/) - Self-hosted web UI for chatting with Ollama and OpenAI-compatible LLMs.
+- [Arcane](https://getarcane.app/) - Docker management UI for a single host, keeps Compose files on disk.
+- [PasteGuard](https://github.com/sgasser/pasteguard) - Local proxy that masks PII and secrets in LLM requests before they leave the machine.
 
 ---
 
@@ -112,6 +113,7 @@ In this section will be listed all the Graphical Applications. A separate sectio
 - [Bouncer](https://flathub.org/apps/io.github.justinrdonnelly.bouncer) - Prompts you to pick a firewalld zone (home/public/work) whenever you connect to a new Wi-Fi network, via NetworkManager.
 - [Digger](https://flathub.org/en/apps/io.github.tobagin.digger) - Digger is a modern DNS lookup tool built with GTK4 and libadwaita that provides an intuitive interface for performing DNS queries and exploring DNS records.
 - [Turn On](https://flathub.org/en/apps/de.swsnr.turnon) - Turn on devices in your network with Wake-on-LAN.
+- [Moonlight](https://flathub.org/apps/com.moonlight_stream.Moonlight) - Client for NVIDIA GameStream and Sunshine. Streams games and the desktop from a remote PC.
 - [OpenSnitch](https://github.com/evilsocket/opensnitch) - OpenSnitch is a GNU/Linux port of the Little Snitch application firewall.
 * [Warp](https://flathub.org/apps/app.drey.Warp) - Warp allows you to securely send files to each other via the internet or local network by exchanging a word-based code.
 * [Netpeek](https://flathub.org/apps/io.github.zingytomato.netpeek) simple network scanner that helps you discover active devices on your local network.
@@ -273,7 +275,7 @@ In this section will be listed all the Graphical Applications. A separate sectio
 - [onwatch](https://onwatch.onllm.dev/) - Track usage and reset windows across Anthropic, Codex, Synthetic, Z.ai, Copilot, MiniMax, Gemini CLI, and Antigravit
 - [ollama](https://ollama.com/) - Start building with open models
 - [CodeGraph](https://github.com/colbymchenry/codegraph) - Builds a semantic knowledge graph of a codebase for faster, smarter code exploration by AI agents.
-- [OpenChamber](https://github.com/openchamber/openchamber) - Desktop and web interface for the OpenCode AI agent.
+- [qmd](https://github.com/tobi/qmd) - On-device search engine for markdown (BM25, vector and LLM re-ranking). Indexes the Obsidian vault for agents; an hourly systemd user timer refreshes the index.
 - [Voxtype](https://github.com/peteonrails/voxtype) - Local, CPU-based voice-to-text with push-to-talk hotkeys, no cloud dependency.
 - [sgpt](https://github.com/tbckr/sgpt) - CLI tool to query LLMs, generate shell commands and code, directly from the terminal.
 - [pi](https://github.com/earendil-works/pi) - A coding agent CLI.
@@ -355,6 +357,9 @@ I use ZSH shell with the following extras:
 
 * [pnpm](https://pnpm.io/) - Fast, disk space efficient package manager
 * [uv](https://docs.astral.sh/uv/) - An extremely fast Python package and project manager, written in Rust.
+* [npm-check-updates](https://github.com/raineorshine/npm-check-updates) - Interactively upgrade `package.json` dependencies to the latest versions, including majors.
+* [go-mod-upgrade](https://github.com/oligot/go-mod-upgrade) - Interactively update outdated Go dependencies, including major versions.
+* [cargo-interactive-update](https://lib.rs/crates/cargo-interactive-update) - Interactively update outdated Rust dependencies in `Cargo.toml`.
 
 ### Git
 
@@ -391,6 +396,7 @@ I use ZSH shell with the following extras:
 * [cloudflare-cli](https://github.com/danielpigott/cloudflare-cli) - CLI for interacting with Cloudflare
 * [hetznercloud/cli](https://github.com/hetznercloud/cli) - A command-line interface for Hetzner Cloud
 * [rclone](https://rclone.org/) - Command-line program to manage files on cloud storage.
+* [B2 CLI](https://www.backblaze.com/docs/cloud-storage-command-line-tools) - Official Backblaze B2 command-line tool.
 
 ### Docker Tools
 
@@ -478,6 +484,7 @@ I use ZSH shell with the following extras:
 - [stu](https://github.com/lusingander/stu) - TUI application for Amazon S3
 - [jwt-tui](https://jwtui.cli.rs/) - TUI for interacting with JSON Web Tokens
 - [redis-tui](https://github.com/redis-tui/redis-tui) - TUI for interacting with Redis
+- [tredis](https://github.com/huseyinbabal/tredis) - TUI for exploring and managing Redis
 - [ktea](https://github.com/jonas-grgt/ktea) - TUI for interacting with Kafka
 - [nats-tui](https://pypi.org/project/nats-tui/) - TUI for NATS Messaging service
 - [algokit](https://github.com/algorandfoundation/algokit-cli) - The Algorand development kit CLI.

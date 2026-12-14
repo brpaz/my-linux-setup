@@ -1,0 +1,30 @@
+---
+- name: Ensure config directory exists
+  ansible.builtin.file:
+    path: "{{ pasteguard_config_dir }}"
+    state: directory
+    mode: "0755"
+
+- name: Install config
+  ansible.builtin.copy:
+    src: config.yaml
+    dest: "{{ pasteguard_config_dir }}/config.yaml"
+    mode: "0644"
+  register: pasteguard_config
+
+- name: Ensure data volume is present
+  community.docker.docker_volume:
+    name: pasteguard-data
+    state: present
+
+- name: Start container
+  community.docker.docker_container:
+    name: pasteguard
+    image: "{{ pasteguard_image }}:{{ pasteguard_version }}"
+    restart_policy: unless-stopped
+    restart: "{{ pasteguard_config.changed }}"
+    ports:
+      - "{{ pasteguard_bind_address }}:{{ pasteguard_port }}:3000"
+    volumes:
+      - "{{ pasteguard_config_dir }}/config.yaml:/pasteguard/config.yaml:ro,Z"
+      - pasteguard-data:/pasteguard/data:z

@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly refresh of the qmd search index
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=5m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -1,4 +1,5 @@
 [Unit]
+OnFailure=notify-failure@%n.service
 Description=Restic B2 Backup Service (Data Pruning)
 Wants=network-online.target
 After=network-online.target

@@ -7,3 +7,4 @@ rust_cargo_tools:
   - { crate: cargo-binstall, binary: cargo-binstall }
   - { crate: cargo-deny, binary: cargo-deny }
   - { crate: commitlint-rs, binary: commitlint }
+  - { crate: cargo-interactive-update, binary: cargo-interactive-update }

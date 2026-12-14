@@ -7,3 +7,4 @@ golang_tools:
   - { package: golang.org/x/tools/cmd/goimports, binary: goimports }
   - { package: github.com/a-h/templ/cmd/templ, binary: templ }
   - { package: github.com/brpaz/go-test-html-report/cmd/go-test-html-report, binary: go-test-html-report }
+  - { package: github.com/oligot/go-mod-upgrade, binary: go-mod-upgrade }

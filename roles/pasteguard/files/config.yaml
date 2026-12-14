@@ -1,0 +1,26 @@
+mode: mask
+providers:
+  openai:
+    base_url: https://api.openai.com/v1
+  anthropic:
+    base_url: https://api.anthropic.com
+pii_detection:
+  detector_url: http://localhost:5002
+  scan_roles: [user, tool, mcp]
+secrets_detection:
+  enabled: true
+  action: mask
+  max_scan_chars: 0
+  scan_roles: [user, tool, mcp]
+logging:
+  database: ./data/pasteguard.db
+  log_masked_content: true
+dashboard:
+  enabled: true
+masking:
+  denylist:
+    - { pattern: 'xox[baprs]-[A-Za-z0-9-]{10,72}', type: SLACK_TOKEN, regex: true }
+    - { pattern: 'https://hooks\.slack\.com/services/T[A-Za-z0-9/]{20,60}', type: SLACK_WEBHOOK, regex: true }
+    - { pattern: '(sk|pk|rk)_(live|test)_[A-Za-z0-9]{20,247}', type: STRIPE_KEY, regex: true }
+    - { pattern: 'AIza[0-9A-Za-z_-]{35}', type: GOOGLE_API_KEY, regex: true }
+    - { pattern: '\b\d{3}-\d{2}-\d{4}\b', type: US_SSN, regex: true }

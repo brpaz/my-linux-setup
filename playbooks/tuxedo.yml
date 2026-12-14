@@ -54,6 +54,7 @@
     - { role: protonvpn, tags: [protonvpn, networking] }
     - { role: speedtest, tags: [networking, speedtest] }
     - { role: tailscale, tags: [tailscale, networking] }
+    - { role: moonlight, tags: [moonlight, networking, remote] }
     - { role: wireshark, tags: [wireshark, networking] }
     - { role: termshark, tags: [termshark, networking, github] }
     - { role: whatip, tags: [whatip, networking] }
@@ -125,8 +126,8 @@
     - { role: claude-code, tags: [claude-code, ai] }
     - { role: rtk, tags: [rtk, ai] }
     - { role: codegraph, tags: [codegraph, ai] }
+    - { role: qmd, tags: [qmd, ai] }
     - { role: onwatch, tags: [onwatch, ai] }
-    - { role: openchamber, tags: [openchamber, ai, github] }
     - { role: voxtype, tags: [voxtype, ai] }
     - { role: pi, tags: [pi, ai, github] }
     - { role: agent-browser, tags: [agent-browser, ai] }
@@ -193,6 +194,7 @@
     - { role: github-cli, tags: [github-cli, github, dev] }
     - { role: glab, tags: [glab, github, dev] }
     - { role: docker, tags: [docker, dev] }
+    - { role: pasteguard, tags: [pasteguard, ai, docker] }
     - { role: pods, tags: [pods, dev, flatpak] }
     - { role: java, tags: [java, dev, programming-language] }
     - { role: node, tags: [node, dev, programming-language] }
@@ -285,7 +287,7 @@
     - { role: sops, tags: [sops, dev, github, cli] }
     - { role: sops-tui, tags: [sops-tui, dev, github, cli] }
     - { role: age, tags: [age, dev, github, cli] }
-    - { role: tldr, tags: [tldr, cli, github] }
+    - { role: tealdeer, tags: [tealdeer, tldr, cli] }
     - { role: shellcheck, tags: [shellcheck, cli] }
     - { role: lazygit, tags: [lazygit, dev, github] }
     - { role: worktrunk, tags: [worktrunk, dev, cli, github, git] }
@@ -311,6 +313,7 @@
     - { role: regex-tui, tags: [regex-tui, utilities, github] }
     - { role: serpl, tags: [serpl, utilities, github] }
     - { role: sqlit, tags: [sqlit, utilities, github] }
+    - { role: tredis, tags: [tredis, utilities, github] }
     - { role: csvlens, tags: [csvlens, utilities, github] }
     - { role: strata, tags: [strata, utilities, github] }
     - { role: duf, tags: [duf, utilities, github] }
@@ -347,6 +350,7 @@
     - { role: authenticator, tags: [authenticator, utilities] }
     - { role: pika-backup, tags: [pika-backup, utilities] }
     - { role: rclone, tags: [rclone, utilities] }
+    - { role: b2, tags: [b2, utilities, github, cli] }
     - { role: mtsync, tags: [mtsync, utilities, github] }
     - { role: ente-photos, tags: [ente-photos, utilities, flatpak] }
     - { role: decoder, tags: [decoder, utilities, flatpak] }

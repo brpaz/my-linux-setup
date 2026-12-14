@@ -9,8 +9,7 @@ SITES=(
     "grafana.localhost"
     "prometheus.localhost"
     "dozzle.localhost"
-    "termix.localhost"
-    "open-webui.localhost"
+    "arcane.localhost"
 )
 
 # ENsure we are in the root directory

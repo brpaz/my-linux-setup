@@ -1,0 +1,10 @@
+[Unit]
+Description=Verify Restic B2 backup (check and test restore)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/restic/restic-b2-backup.conf
+ExecStart=%h/.local/bin/restic-b2-verify
+ExecStopPost=-/bin/sh -c 'if [ "$SERVICE_RESULT" = "success" ]; then /usr/bin/notify-send -a "Restic Backup" "Backup verified" "Check and test restore passed."; else /usr/bin/notify-send -u critical -a "Restic Backup" "Backup verification failed" "Result: $SERVICE_RESULT. See journalctl --user -u restic-b2-verify."; fi'

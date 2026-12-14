@@ -1,0 +1,6 @@
+---
+arcane_image: ghcr.io/getarcaneapp/manager
+arcane_version: "v3.2.1"
+arcane_domain: arcane.localhost
+arcane_port: "3552"
+arcane_config_dir: "{{ ansible_facts['env']['HOME'] }}/.config/arcane"

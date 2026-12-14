@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh the qmd search index
+
+[Service]
+Type=oneshot
+ExecStart={{ qmd_bin_dir }}/qmd update
+ExecStart={{ qmd_bin_dir }}/qmd embed
+TimeoutStartSec=2h
+Nice=19
+IOSchedulingClass=idle

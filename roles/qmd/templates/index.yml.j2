@@ -1,0 +1,10 @@
+collections:
+  obsidian-vault:
+    path: {{ qmd_vault_dir }}
+    pattern: "**/*.md"
+    ignore:
+{% for pattern in qmd_ignore %}
+      - "{{ pattern }}"
+{% endfor %}
+    context:
+      "": Personal Obsidian vault for all my personal notes and second brain

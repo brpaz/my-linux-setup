@@ -1,0 +1,23 @@
+---
+- name: Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: huseyinbabal
+    repo: tredis
+    token: "{{ github_token }}"
+  register: tredis_release
+
+- name: Download and extract archive
+  ansible.builtin.unarchive:
+    src: https://github.com/huseyinbabal/tredis/releases/download/{{ tredis_release.tag }}/tredis-x86_64-unknown-linux-musl.tar.gz
+    dest: "{{ setup_dir }}"
+    remote_src: true
+  become: true
+
+- name: Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/tredis"
+    dest: "{{ bin_dir }}/tredis"
+    mode: a+x
+    remote_src: true
+  become: true

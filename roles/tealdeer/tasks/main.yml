@@ -1,0 +1,6 @@
+---
+- name: Tealdeer | Install
+  ansible.builtin.package:
+    name: tealdeer
+    state: present
+  become: true

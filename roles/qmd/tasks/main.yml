@@ -1,0 +1,47 @@
+---
+- name: Install
+  community.general.npm:
+    name: "@tobilu/qmd"
+    state: latest
+    global: true
+
+- name: Ensure config directory exists
+  ansible.builtin.file:
+    path: "{{ ansible_facts.env.HOME }}/.config/qmd"
+    state: directory
+    mode: "0755"
+
+# Seed only: qmd rewrites this file when collections or contexts change.
+- name: Seed index config
+  ansible.builtin.template:
+    src: index.yml.j2
+    dest: "{{ ansible_facts.env.HOME }}/.config/qmd/index.yml"
+    mode: "0644"
+    force: false
+
+- name: Ensure user systemd directory exists
+  ansible.builtin.file:
+    path: "{{ ansible_facts.env.HOME }}/.config/systemd/user"
+    state: directory
+    mode: "0755"
+
+- name: Create index refresh unit files
+  ansible.builtin.template:
+    src: "{{ item }}.j2"
+    dest: "{{ ansible_facts.env.HOME }}/.config/systemd/user/{{ item }}"
+    mode: "0644"
+  loop:
+    - qmd-update.service
+    - qmd-update.timer
+
+- name: Reload systemd user daemon
+  ansible.builtin.systemd:
+    daemon_reload: true
+    scope: user
+
+- name: Enable and start index refresh timer
+  ansible.builtin.systemd:
+    name: qmd-update.timer
+    scope: user
+    enabled: true
+    state: started

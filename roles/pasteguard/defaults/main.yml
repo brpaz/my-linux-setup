@@ -1,0 +1,6 @@
+---
+pasteguard_image: ghcr.io/sgasser/pasteguard
+pasteguard_version: "0.10.0"
+pasteguard_bind_address: "127.0.0.1"
+pasteguard_port: 24731
+pasteguard_config_dir: "{{ ansible_facts.env.HOME }}/.config/pasteguard"

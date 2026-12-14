@@ -1,0 +1,60 @@
+---
+- name: Ensure config directory exists
+  ansible.builtin.file:
+    path: "{{ arcane_config_dir }}"
+    state: directory
+    mode: "0700"
+
+- name: Check for existing encryption key
+  ansible.builtin.stat:
+    path: "{{ arcane_config_dir }}/encryption.key"
+  register: arcane_key
+
+# Losing this key makes the credentials stored in arcane-data unreadable, so it is generated once and never rotated.
+- name: Generate encryption key
+  community.docker.docker_container:
+    name: arcane-keygen
+    image: "{{ arcane_image }}:{{ arcane_version }}"
+    command: /app/arcane generate secret
+    detach: false
+    cleanup: true
+    output_logs: true
+  register: arcane_keygen
+  no_log: true
+  when: not arcane_key.stat.exists
+
+# World-readable so the container's unprivileged runtime user can read it; the 0700 config directory keeps other host users out.
+- name: Store encryption key
+  ansible.builtin.copy:
+    content: "{{ (arcane_keygen.container.Output | trim).splitlines() | last }}\n"
+    dest: "{{ arcane_config_dir }}/encryption.key"
+    mode: "0644"
+  no_log: true
+  when: not arcane_key.stat.exists
+
+- name: Ensure data volume is present
+  community.docker.docker_volume:
+    name: arcane-data
+    state: present
+
+- name: Start container
+  community.docker.docker_container:
+    name: arcane
+    image: "{{ arcane_image }}:{{ arcane_version }}"
+    networks:
+      - name: traefik-public
+    restart_policy: unless-stopped
+    cgroupns_mode: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - arcane-data:/app/data
+      - "{{ arcane_config_dir }}/encryption.key:/run/secrets/arcane_encryption_key:ro,Z"
+    env:
+      ARCANE_APP_URL: "https://{{ arcane_domain }}"
+      ARCANE_ENCRYPTION_KEY_FILE: /run/secrets/arcane_encryption_key
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.arcane.entrypoints: websecure
+      traefik.http.routers.arcane.rule: Host(`{{ arcane_domain }}`)
+      traefik.http.routers.arcane.tls: "true"
+      traefik.http.services.arcane.loadbalancer.server.port: "{{ arcane_port }}"

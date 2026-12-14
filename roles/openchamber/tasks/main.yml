@@ -1,6 +1,0 @@
----
-- name: Install
-  community.general.npm:
-    name: "@openchamber/web"
-    state: latest
-    global: true

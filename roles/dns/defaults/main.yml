@@ -22,6 +22,10 @@ dns_min_ttl: 300
 dns_dnscrypt_enabled: true
 dns_dnscrypt_address: "127.0.0.1"
 dns_dnscrypt_port: "55353"
+# Names from the resolver lists. Quad9 entries carry the "quad9-" source prefix.
+dns_dnscrypt_servers:
+  - cloudflare
+  - quad9-doh-ip4-port443-nofilter-pri
 
 # Domain resolvers: list of {domain, resolver, name} dicts
 dns_custom_resolvers:

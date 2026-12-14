@@ -104,6 +104,7 @@
     - { role: dev-toolbox, tags: [dev-toolbox, dev] }
     # DevOps
     - { role: docker, tags: [docker, devops] }
+    - { role: pasteguard, tags: [pasteguard, ai, docker] }
     - { role: kind, tags: [kind, devops, kubernetes, github] }
     - { role: k9s, tags: [k9s, devops, kubernetes, github] }
     - { role: stern, tags: [stern, devops, kubernetes, github] }
@@ -124,9 +125,11 @@
     - { role: taskfile, tags: [task, github, dev] }
     - { role: sqlite, tags: [sqlite, dev, cli] }
     - { role: redis, tags: [redis, dev] }
+    - { role: tredis, tags: [tredis, dev, cli, github] }
     # Network
     - { role: protonvpn, tags: [protonvpn, network] }
     - { role: tailscale, tags: [tailscale, network] }
+    - { role: moonlight, tags: [moonlight, network, remote] }
 
     # Internet
     - { role: firefox, tags: [firefox, internet] }
@@ -169,8 +172,9 @@
     - { role: opencode, tags: [opencode, ai, github] }
     - { role: claude-code, tags: [claude-code, ai] }
     - { role: codegraph, tags: [codegraph, ai] }
+    - { role: qmd, tags: [qmd, ai] }
     - { role: agent-browser, tags: [agent-browser, ai] }
     # Docker Applications
     - { role: traefik, tags: [traefik, docker] }
     - { role: dozzle, tags: [dozzle, docker] }
-    - { role: open-webui, tags: [open-webui, docker] }
+    - { role: arcane, tags: [arcane, docker] }

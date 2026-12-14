@@ -1,0 +1,8 @@
+---
+qmd_vault_dir: "{{ ansible_facts.env.HOME }}/Knowledge"
+qmd_bin_dir: "{{ ansible_facts.env.HOME }}/.npm-global/bin"
+qmd_ignore:
+  - "02 - Personal/@Contacts/**"
+  - "02 - Personal/Living Space/**"
+  - "02 - Personal/Memories/**"
+  - "02 - Personal/Events/**"
