@@ -1,0 +1,6 @@
+---
+- name: Install
+  community.general.pipx:
+    name: visidata
+    state: present
+    python: "{{ ansible_python_interpreter }}"

@@ -315,6 +315,7 @@
     - { role: sqlit, tags: [sqlit, utilities, github] }
     - { role: tredis, tags: [tredis, utilities, github] }
     - { role: csvlens, tags: [csvlens, utilities, github] }
+    - { role: visidata, tags: [visidata, utilities, cli] }
     - { role: strata, tags: [strata, utilities, github] }
     - { role: duf, tags: [duf, utilities, github] }
     - { role: gdu, tags: [gdu, utilities, github] }

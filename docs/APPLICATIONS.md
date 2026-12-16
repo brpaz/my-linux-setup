@@ -447,6 +447,7 @@ I use ZSH shell with the following extras:
 - [gnome-extensions-cli](https://github.com/essembeh/gnome-extensions-cli) - Command line tool to manage your Gnome Shell extensions
 - [TabCTL](https://github.com/slastra/tabctl) - Control your browser tabs from the terminal.
 - [csvlens](https://github.com/YS-L/csvlens) - A command-line tool for viewing and filtering CSV files.
+- [VisiData](https://www.visidata.org/) - Interactive terminal multitool for viewing, editing and querying tabular data such as CSV.
 - [gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with a TUI, written in Go.
 - [posting](https://posting.sh/) - A modern, keyboard-driven API client that lives in your terminal.
 - [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A TUI to explore and call OpenAPI/Swagger-defined endpoints from the terminal.
