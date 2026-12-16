@@ -7,6 +7,10 @@
   ansible.builtin.include_tasks: arch.yml
   when: ansible_facts["distribution"] == 'Archlinux'
 
+- name: Install autocomplete
+  ansible.builtin.shell: gh completion -s zsh > {{ shell_completions_dir }}/_gh
+  changed_when: true
+
 - name: Install Extensions
   ansible.builtin.command:
     cmd: gh extension install {{ item }}
