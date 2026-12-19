@@ -1,0 +1,16 @@
+---
+- name: FX | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: antonmedv
+    repo: fx
+    token: "{{ github_token }}"
+  register: fx_release
+
+- name: FX | Install
+  ansible.builtin.get_url:
+    url: "https://github.com/antonmedv/fx/releases/download/{{ fx_release.tag }}/fx_linux_amd64"
+    dest: "{{ bin_dir }}/fx"
+    mode: a+x
+    force: true
+  become: true

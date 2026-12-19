@@ -1,0 +1,4 @@
+---
+- name: Include Fedora tasks
+  ansible.builtin.include_tasks: fedora.yml
+  when: ansible_facts["distribution"] == 'Fedora'

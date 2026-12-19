@@ -80,7 +80,7 @@
     - { role: defuddle, tags: [defuddle, cli] }
     - { role: single-file, tags: [single-file, github, cli] }
     - { role: fastfetch, tags: [fastfetch, terminal] }
-    - { role: exa, tags: [exa, terminal, github] }
+    - { role: eza, tags: [eza, terminal] }
     - { role: yazi, tags: [yazi, terminal, github] }
     - { role: tailspin, tags: [tailspin, terminal, github] }
     - { role: lazygit, tags: [lazygit, cli, github] }

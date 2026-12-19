@@ -1,0 +1,23 @@
+---
+- name: Hyperfine | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: sharkdp
+    repo: hyperfine
+    token: "{{ github_token }}"
+  register: hyperfine_release
+
+- name: Hyperfine | Download
+  ansible.builtin.unarchive:
+    dest: "{{ setup_dir }}"
+    remote_src: true
+    src: "https://github.com/sharkdp/hyperfine/releases/download/{{ hyperfine_release.tag }}/hyperfine-{{ hyperfine_release.tag }}-x86_64-unknown-linux-gnu.tar.gz"
+  become: true
+
+- name: Hyperfine | Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/hyperfine-{{ hyperfine_release.tag }}-x86_64-unknown-linux-gnu/hyperfine"
+    dest: "{{ bin_dir }}/hyperfine"
+    mode: a+x
+    remote_src: true
+  become: true

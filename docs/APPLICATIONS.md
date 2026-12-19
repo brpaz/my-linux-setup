@@ -330,6 +330,12 @@ I use ZSH shell with the following extras:
 * [single-file](https://github.com/gildas-lormeau/single-file-cli) - Save a complete web page into a single HTML file.
 * [glow](https://github.com/charmbracelet/glow) - Render markdown on the CLI
 * [yazi](https://github.com/sxyazi/yazi) - Blazing fast terminal file manager written in Rust, based on async I/O.
+* [trash-cli](https://github.com/andreafrancia/trash-cli) - Command line interface to the freedesktop.org trash can, used by yazi to delete safely.
+* [ripdrag](https://github.com/nik012003/ripdrag) - Drag and drop files out of the terminal into GUI apps.
+* [chafa](https://github.com/hpjansson/chafa) - Image previews in terminals without a graphics protocol.
+* [resvg](https://github.com/linebender/resvg) - SVG rendering for yazi previews.
+* [sshfs](https://github.com/libfuse/sshfs) - Mount remote directories over SSH.
+* [dust](https://github.com/bootandy/dust) - Disk usage viewer, a more intuitive `du`.
 * [tailspin](https://github.com/bensadeh/tailspin) - A terminal tool for managing and visualizing logs.
 * [tv](https://github.com/alexpasmantier/television) - A portable and hackable fuzzy finder for the terminal.
 * [serpl](https://github.com/yassinebridi/serpl) - A simple terminal UI for search and replace, ala VS Code.
@@ -350,7 +356,7 @@ I use ZSH shell with the following extras:
 
 ### Http Tools
 
-* [httpie](https://github.com/jakubroztocil/httpie) - Modern command line HTTP client – user-friendly curl alternative with intuitive UI, JSON support, syntax highlighting, wget-like downloads, extensions, etc
+* [xh](https://github.com/ducaale/xh) - Fast, friendly HTTP client with HTTPie-style syntax, written in Rust.
 * [k6](https://k6.io/) - Load testing for engineering teams.
 
 ### Package Managers
@@ -448,6 +454,8 @@ I use ZSH shell with the following extras:
 - [TabCTL](https://github.com/slastra/tabctl) - Control your browser tabs from the terminal.
 - [csvlens](https://github.com/YS-L/csvlens) - A command-line tool for viewing and filtering CSV files.
 - [VisiData](https://www.visidata.org/) - Interactive terminal multitool for viewing, editing and querying tabular data such as CSV.
+- [fx](https://github.com/antonmedv/fx) - Interactive terminal JSON viewer and processor.
+- [hyperfine](https://github.com/sharkdp/hyperfine) - Command-line benchmarking tool.
 - [gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with a TUI, written in Go.
 - [posting](https://posting.sh/) - A modern, keyboard-driven API client that lives in your terminal.
 - [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A TUI to explore and call OpenAPI/Swagger-defined endpoints from the terminal.

@@ -1,0 +1,6 @@
+---
+- name: Install eza
+  ansible.builtin.package:
+    name: eza
+    state: present
+  become: true

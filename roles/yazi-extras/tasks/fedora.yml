@@ -1,0 +1,23 @@
+---
+- name: Install packages
+  ansible.builtin.dnf:
+    name:
+      - trash-cli
+      - chafa
+      - poppler-utils
+      - ImageMagick
+      - fuse-sshfs
+      - gvfs-smb
+      - gvfs-fuse
+      - du-dust
+      - gtk4-devel
+    state: present
+  become: true
+
+- name: Cargo tools | Install
+  ansible.builtin.command:
+    cmd: "{{ ansible_facts.env.HOME }}/.cargo/bin/cargo install {{ item.crate }}"
+    creates: "{{ ansible_facts.env.HOME }}/.cargo/bin/{{ item.binary }}"
+  loop:
+    - { crate: ripdrag, binary: ripdrag }
+    - { crate: resvg, binary: resvg }

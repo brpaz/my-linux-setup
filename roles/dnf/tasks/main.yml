@@ -17,7 +17,7 @@
       - make
       - pwgen
       - lnav
-      - httpie
+      - perl-Image-ExifTool
       - htop
       - iotop
       - tree

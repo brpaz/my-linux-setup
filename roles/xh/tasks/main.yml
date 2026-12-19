@@ -1,0 +1,30 @@
+---
+- name: XH | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: ducaale
+    repo: xh
+    token: "{{ github_token }}"
+  register: xh_release
+
+- name: XH | Download
+  ansible.builtin.unarchive:
+    dest: "{{ setup_dir }}"
+    remote_src: true
+    src: "https://github.com/ducaale/xh/releases/download/{{ xh_release.tag }}/xh-{{ xh_release.tag }}-x86_64-unknown-linux-musl.tar.gz"
+  become: true
+
+- name: XH | Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/xh-{{ xh_release.tag }}-x86_64-unknown-linux-musl/xh"
+    dest: "{{ bin_dir }}/xh"
+    mode: a+x
+    remote_src: true
+  become: true
+
+- name: XH | Link xhs for HTTPS by default
+  ansible.builtin.file:
+    src: "{{ bin_dir }}/xh"
+    dest: "{{ bin_dir }}/xhs"
+    state: link
+  become: true

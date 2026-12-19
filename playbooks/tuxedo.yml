@@ -266,7 +266,7 @@
     # =============================================
     # CLI Tools
     # =============================================
-    - { role: exa, tags: [exa, cli, github] }
+    - { role: eza, tags: [eza, cli] }
     - { role: bat, tags: [bat, github] }
     - { role: fzf, tags: [fzf, cli, github] }
     - { role: fd, tags: [fd, cli, github] }
@@ -301,6 +301,7 @@
     - { role: sgpt, tags: [sgpt, utilities, github] }
     - { role: zellij, tags: [zellij, tui, utilities, github] }
     - { role: yazi, tags: [yazi, tui, utilities] }
+    - { role: yazi-extras, tags: [yazi-extras, tui, utilities] }
     - { role: shfmt, tags: [shfmt, utilities, github] }
     - { role: lazyjournal, tags: [lazyjournal, utilities, github] }
     - { role: gnome-logs, tags: [gnome-logs, utilities] }
@@ -316,6 +317,9 @@
     - { role: tredis, tags: [tredis, utilities, github] }
     - { role: csvlens, tags: [csvlens, utilities, github] }
     - { role: visidata, tags: [visidata, utilities, cli] }
+    - { role: fx, tags: [fx, utilities, github] }
+    - { role: hyperfine, tags: [hyperfine, utilities, github] }
+    - { role: xh, tags: [xh, utilities, github] }
     - { role: strata, tags: [strata, utilities, github] }
     - { role: duf, tags: [duf, utilities, github] }
     - { role: gdu, tags: [gdu, utilities, github] }
