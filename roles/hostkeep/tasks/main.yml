@@ -1,0 +1,22 @@
+---
+- name: Hostkeep | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: volodymyr-malishevskyi
+    repo: hostkeep
+    token: "{{ github_token }}"
+  register: hostkeep_release
+
+- name: Hostkeep | Download
+  ansible.builtin.unarchive:
+    dest: "{{ setup_dir }}"
+    remote_src: true
+    src: https://github.com/volodymyr-malishevskyi/hostkeep/releases/download/{{ hostkeep_release.tag }}/hostkeep-x86_64-unknown-linux-gnu.tar.xz
+  become: true
+
+- name: Hostkeep | Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/hostkeep-x86_64-unknown-linux-gnu/hostkeep"
+    dest: "{{ bin_dir }}/hostkeep"
+    mode: a+x
+  become: true

@@ -279,7 +279,7 @@
     - { role: glow, tags: [glow, github, cli] }
     - { role: graphviz, tags: [graphviz, multimedia] }
     - { role: gum, tags: [gum, github, cli] }
-    - { role: hostctl, tags: [hostctl, github, dev] }
+    - { role: hostkeep, tags: [hostkeep, github, dev] }
     - { role: fastfetch, tags: [fastfetch, cli] }
     - { role: pandoc, tags: [pandoc, cli] }
     - { role: defuddle, tags: [defuddle, cli] }

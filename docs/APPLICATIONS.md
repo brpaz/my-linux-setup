@@ -461,7 +461,7 @@ I use ZSH shell with the following extras:
 - [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A TUI to explore and call OpenAPI/Swagger-defined endpoints from the terminal.
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl) - Lightweight brightness control tool.
 - [bluetuith](https://github.com/bluetuith-org/bluetuith) - A TUI Bluetooth connection manager.
-- [hostctl](https://github.com/guumaster/hostctl) - Manage /etc/hosts profiles with ease.
+- [hostkeep](https://github.com/volodymyr-malishevskyi/hostkeep) - TUI editor for /etc/hosts: toggle, group and edit host entries safely.
 - [netscanner](https://github.com/w-yv/netscanner) - A TUI network scanner: discover devices, ports, and services.
 - [ouch](https://github.com/ouch-org/ouch) - Painless compression and decompression for the command line.
 - [systemctl-tui](https://github.com/rgwood/systemctl-tui) - A TUI for interacting with systemd services.
