@@ -1,5 +1,0 @@
-- name: Install
-  community.general.npm:
-    name: hunkdiff
-    state: latest
-    global: true

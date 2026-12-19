@@ -257,7 +257,6 @@
     - { role: ngrok, tags: [ngrok, dev] }
     - { role: act, tags: [act, dev, github] }
     - { role: gitte, tags: [gitte, git, dev, flatpak] }
-    - { role: hunk, tags: [hunk, dev, github] }
     - { role: ec, tags: [ec, dev, github] }
     - { role: lazyssh, tags: [lazyssh, dev, github] }
     - { role: navi, tags: [navi, dev, github] }

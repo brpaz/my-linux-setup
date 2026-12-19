@@ -378,7 +378,6 @@ I use ZSH shell with the following extras:
 * [goreleaser](https://github.com/goreleaser/goreleaser) - Deliver Go binaries as fast and easily as possible.
 * [conduct](https://www.npmjs.com/package/conduct) - Generate a code of conduct file for your project.
 * [Forgejo cli](https://codeberg.org/forgejo-contrib/forgejo-cli)
-* [hunk](https://github.com/aweary/hunkdiff) - A visual, interactive git diff tool for the terminal.
 * [Radicle](https://radicle.xyz/) - Open source, peer-to-peer code collaboration and code forge, built on Git.
 
 ### Scaffolding tools
