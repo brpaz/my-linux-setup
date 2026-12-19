@@ -100,7 +100,7 @@
     # # Productivity
     # # =============================================
     - { role: drawio, tags: [drawio, productivity] }
-    - { role: reefgraph, tags: [reefgraph, productivity, github] }
+    - { role: reefgraph, tags: [reefgraph, productivity] }
     - { role: readest, tags: [readest, utilities] }
     - { role: gnome-calendar, tags: [gnome-calendar, productivity] }
     - { role: gnome-contacts, tags: [gnome-contacts, productivity] }
@@ -162,7 +162,7 @@
     - { role: gelly, tags: [gelly, multimedia] }
     - { role: scramble, tags: [scramble, flatpak, multimedia] }
     - { role: tsukimi, tags: [tsukimi, jellyfin, multimedia] }
-    - { role: mimick, tags: [mimick, flatpak, multimedia]}
+    - { role: mimick, tags: [mimick, flatpak, multimedia] }
 
     # # # =============================================
     # # # Multimedia (Other)
@@ -228,7 +228,7 @@
     - { role: kubectx, tags: [kubectx, dev, cli, kubernetes, github] }
     - { role: lazydocker, tags: [lazydocker, dev, cli, docker, github] }
     - { role: d4s, tags: [d4s, docker, github, cli] }
-    - { role: lefthook, tags: [lefthook, dev, github] }
+    - { role: lefthook, tags: [lefthook, dev] }
     - { role: mkcert, tags: [mkcert, dev, github] }
     - { role: mise, tags: [mise, dev, github] }
     - { role: nix, tags: [nix, dev] }
@@ -254,7 +254,6 @@
     - { role: dbdelve, tags: [dbdelve, dev, github] }
     - { role: lazyenv, tags: [lazyenv, dev] }
     - { role: sonar, tags: [sonar, dev, flaptpak] }
-    - { role: ngrok, tags: [ngrok, dev] }
     - { role: act, tags: [act, dev, github] }
     - { role: gitte, tags: [gitte, git, dev, flatpak] }
     - { role: ec, tags: [ec, dev, github] }
@@ -272,7 +271,6 @@
     - { role: rigrep, tags: [rigrep, github, cli] }
     - { role: sd, tags: [sd, cli, github] }
     - { role: jq, tags: [jq, cli, dev, github] }
-    - { role: just, tags: [just, cli, dev, github] }
     - { role: yq, tags: [yq, github, cli] }
     - { role: yamllint, tags: [yamllint, cli] }
     - { role: glow, tags: [glow, github, cli] }
@@ -291,13 +289,11 @@
     - { role: lazygit, tags: [lazygit, dev, github] }
     - { role: worktrunk, tags: [worktrunk, dev, cli, github, git] }
     - { role: tuicr, tags: [tuicr, dev, github] }
-    - { role: herdr, tags: [herdr, dev, github] }
     - { role: asciinema, tags: [asciinema, cli, github] }
     - { role: copier, tags: [copier, utilities] }
     - { role: tabctl, tags: [tabctl, utilities] }
     - { role: zoxide, tags: [zoxide] }
     - { role: netscanner, tags: [netscanner, tui, utilities] }
-    - { role: sgpt, tags: [sgpt, utilities, github] }
     - { role: zellij, tags: [zellij, tui, utilities, github] }
     - { role: yazi, tags: [yazi, tui, utilities] }
     - { role: yazi-extras, tags: [yazi-extras, tui, utilities] }
@@ -326,7 +322,6 @@
     - { role: posting, tags: [posting, dev, cli] }
     - { role: openapi-tui, tags: [openapi-tui, dev, cli, github] }
     - { role: hl, tags: [hl, utilities, github] }
-    - { role: eget, tags: [eget, utilities, github] }
     - { role: snitch, tags: [snitch, utilities, github] }
     - { role: ohmyssh, tags: [ohmyssh, utilities, github] }
     # =============================================
@@ -355,12 +350,14 @@
     - { role: pika-backup, tags: [pika-backup, utilities] }
     - { role: rclone, tags: [rclone, utilities] }
     - { role: b2, tags: [b2, utilities, github, cli] }
-    - { role: mtsync, tags: [mtsync, utilities, github] }
     - { role: ente-photos, tags: [ente-photos, utilities, flatpak] }
     - { role: decoder, tags: [decoder, utilities, flatpak] }
     - { role: keyrack, tags: [keyrack, utilities, flatpak] }
     - { role: yubikey-manager, tags: [yubikey-manager, utilities, security] }
-    - { role: yubico-authenticator, tags: [yubico-authenticator, utilities, security, flatpak] }
+    - {
+        role: yubico-authenticator,
+        tags: [yubico-authenticator, utilities, security, flatpak],
+      }
     - { role: calligraphy, tags: [calligraphy, utilities, flatpak] }
     - { role: frog, tags: [frog, utilities, flatpak] }
     - { role: asciidraw, tags: [asciidraw, utilities, flatpak] }

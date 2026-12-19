@@ -41,3 +41,17 @@ tasks:
       - ansible-playbook -i {{ .INVENTORY }} --ask-become-pass ${PLAYBOOK:-playbooks/zenbook.yml} --tags ${TAG:-all}
     vars:
       INVENTORY: "inventories/personal/hosts.ini"
+
+  update-github-tuxedo:
+    desc: Update all GitHub-release installed tools on tuxedo
+    cmds:
+      - ansible-playbook -i {{ .INVENTORY }} --ask-become-pass playbooks/tuxedo.yml --tags github
+    vars:
+      INVENTORY: "inventories/personal/hosts.ini"
+
+  update-github-zenbook:
+    desc: Update all GitHub-release installed tools on zenbook
+    cmds:
+      - ansible-playbook -i {{ .INVENTORY }} --ask-become-pass playbooks/zenbook.yml --tags github
+    vars:
+      INVENTORY: "inventories/personal/hosts.ini"

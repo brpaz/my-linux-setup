@@ -219,7 +219,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 * [Cryptomator](https://flathub.org/apps/details/org.cryptomator.Cryptomator) - Free client-side encryption for your cloud files.
 * [Pika Backup](https://flathub.org/apps/details/org.gnome.World.PikaBackup) - Doing backups the easy way. Plugin your USB drive and let the Pika do the rest for you.
 * [Grsync](https://sourceforge.net/projects/grsync/) - Grsync is used to synchronize folders, files and make backups. It is a rsync GUI (Graphical User Interface).
-* [MtSync](https://codeberg.org/gavindi/MtSync) - A GTK4/libadwaita frontend to rclone to (auto)mount and sync your data.
 * [Ente Photos](https://flathub.org/en/apps/io.ente.photos) - Open-source, end-to-end encrypted photo storage app, letting you securely back up and organize your photos across devices.
 * [Strata](https://github.com/lgse/strata) - The best file manager on Linux.
 * [Bitwarden](https://flathub.org/en/apps/com.bitwarden.desktop) - A secure and free password manager for all of your devices.
@@ -277,7 +276,6 @@ In this section will be listed all the Graphical Applications. A separate sectio
 - [CodeGraph](https://github.com/colbymchenry/codegraph) - Builds a semantic knowledge graph of a codebase for faster, smarter code exploration by AI agents.
 - [qmd](https://github.com/tobi/qmd) - On-device search engine for markdown (BM25, vector and LLM re-ranking). Indexes the Obsidian vault for agents; an hourly systemd user timer refreshes the index.
 - [Voxtype](https://github.com/peteonrails/voxtype) - Local, CPU-based voice-to-text with push-to-talk hotkeys, no cloud dependency.
-- [sgpt](https://github.com/tbckr/sgpt) - CLI tool to query LLMs, generate shell commands and code, directly from the terminal.
 - [pi](https://github.com/earendil-works/pi) - A coding agent CLI.
 
 ---
@@ -497,12 +495,9 @@ I use ZSH shell with the following extras:
 - [nats-tui](https://pypi.org/project/nats-tui/) - TUI for NATS Messaging service
 - [algokit](https://github.com/algorandfoundation/algokit-cli) - The Algorand development kit CLI.
 - [devcontainers-cli](https://github.com/devcontainers/cli) - Reference implementation for the Dev Container spec.
-- [herdr](https://herdr.dev) - The runtime your coding agents live on.
-- [eget](https://github.com/zyedidia/eget) - Easily install pre-built binaries from GitHub releases.
 - [ghgrab](https://github.com/abhixdd/ghgrab) - Download release binaries from GitHub repos.
 - [lazyenv](https://github.com/lazynop/lazyenv) - A TUI for managing environment variables.
 - [lazyssh](https://github.com/Adembc/lazyssh) - A TUI SSH connection manager.
-- [ngrok](https://ngrok.com/) - Expose local servers to the internet with secure tunnels.
 - [omnyssh](https://github.com/timhartmann7/omnyssh) - A keyboard-driven TUI for managing SSH connections, servers, monitoring and file transfer.
 - [sqlit](https://github.com/joeychilson/sqlit) - A TUI for running SQL queries.
 - [turbolift](https://github.com/Skyscanner/turbolift) - Tool for making large-scale code changes across many repositories.

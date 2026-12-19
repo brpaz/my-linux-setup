@@ -1,5 +1,0 @@
----
-- name: Install
-  community.general.flatpak:
-    name: io.github.idevecore.Valuta
-    state: present
