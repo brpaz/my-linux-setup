@@ -52,10 +52,10 @@ case "$ID" in
     ;;
 esac
 
-gh auth status --hostname github.com >/dev/null 2>&1 ||
+gh auth status >/dev/null 2>&1 ||
   gh auth login --hostname github.com --git-protocol https --web
-gh auth setup-git --hostname github.com
-export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token --hostname github.com)}"
+gh auth setup-git
+export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}"
 
 if [[ -f requirements.txt && -d playbooks ]]; then
   log_info "Already inside a clone, re-provisioning in place..."
