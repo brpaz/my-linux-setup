@@ -5,16 +5,28 @@
     state: present
   become: true
 
-# The token reaches git through a one-shot credential helper in the environment,
-# so it never appears in the clone URL, the process arguments or .git/config.
+- name: Dotfiles | Check GitHub CLI login
+  ansible.builtin.command: gh auth status --hostname github.com
+  register: dotfiles_gh_auth
+  changed_when: false
+  failed_when: false
+
+- name: Dotfiles | Log in to GitHub CLI
+  ansible.builtin.command: gh auth login --hostname github.com --with-token
+  args:
+    stdin: "{{ github_token }}"
+  no_log: true
+  changed_when: true
+  when: dotfiles_gh_auth.rc != 0
+
+# Lets git use the gh login for HTTPS clones of the private dotfiles repo, so the
+# token never appears in the clone URL, the process arguments or .git/config.
+- name: Dotfiles | Use GitHub CLI as git credential helper
+  ansible.builtin.command: gh auth setup-git --hostname github.com
+  changed_when: true
+
 - name: Dotfiles | Clone Repository
   ansible.builtin.command: yadm clone -f "{{ dotfiles_clone_url }}"
-  environment:
-    GITHUB_TOKEN: "{{ github_token }}"
-    GIT_CONFIG_COUNT: "1"
-    GIT_CONFIG_KEY_0: credential.helper
-    GIT_CONFIG_VALUE_0: '!f() { echo username=brpaz; echo "password=$GITHUB_TOKEN"; }; f'
-  no_log: true
   changed_when: true
 
 - name: Reset dotfiles to the remote repo
