@@ -14,7 +14,7 @@ What if most of this setup, can be automated? That´s where [Ansible](https://an
 
 * The `inventories/personal/hosts.ini` inventory.
 * Fedora for `tuxedo-laptop` or Arch Linux for `zenbook-laptop`.
-* GitHub personal access token. You can get one [here](https://github.com/settings/tokens).
+* A GitHub account to log in with. `install.sh` installs `gh` and runs `gh auth login`.
 
 ## What is included
 
@@ -42,7 +42,6 @@ This keeps shared variables in inventory group vars, machine-specific values in 
 On a brand new Fedora or Arch machine, bootstrap everything with a single command:
 
 ```sh
-export GITHUB_TOKEN=<my_github_token>
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/brpaz/my-linux-setup/master/install.sh)"
 ```
 

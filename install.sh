@@ -5,8 +5,10 @@
 #
 # On a brand new Fedora or Arch install:
 #
-#   export GITHUB_TOKEN=<personal access token>
 #   bash -c "$(curl -fsSL https://raw.githubusercontent.com/brpaz/my-linux-setup/master/install.sh)"
+#
+# It installs gh and asks for a GitHub login, which the private dotfiles clone
+# and the GitHub release lookups use.
 #
 # Re-running it later from inside an existing clone (e.g. `./install.sh`)
 # skips the clone step and just re-provisions.
@@ -18,8 +20,6 @@ set -euo pipefail
 REPO_URL="https://github.com/brpaz/my-linux-setup.git"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/my-linux-setup}"
 INVENTORY="${INVENTORY:-inventories/personal/hosts.ini}"
-
-: "${GITHUB_TOKEN:?Set GITHUB_TOKEN to a GitHub personal access token before running this script (see README.md)}"
 
 trap 'exit' INT
 
@@ -39,18 +39,23 @@ case "$ID" in
   fedora)
     echo "Installing base packages..."
     sudo dnf update -y
-    sudo dnf install -y git curl python3 python3-pip python3-devel dnf-plugins-core gum
+    sudo dnf install -y git curl python3 python3-pip python3-devel dnf-plugins-core gum gh
     ;;
   arch)
     echo "Installing base packages..."
     sudo pacman -Syu --noconfirm
-    sudo pacman -S --noconfirm git curl python python-pip gum
+    sudo pacman -S --noconfirm git curl python python-pip gum github-cli
     ;;
   *)
     echo "Unsupported distro: $ID. This repo only supports Fedora and Arch." >&2
     exit 1
     ;;
 esac
+
+gh auth status >/dev/null 2>&1 ||
+  gh auth login --hostname github.com --git-protocol https --web
+gh auth setup-git
+export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}"
 
 if [[ -f requirements.txt && -d playbooks ]]; then
   log_info "Already inside a clone, re-provisioning in place..."
