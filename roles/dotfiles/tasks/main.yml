@@ -5,28 +5,6 @@
     state: present
   become: true
 
-- name: Dotfiles | Check GitHub CLI login
-  ansible.builtin.command: gh auth status --hostname github.com
-  register: dotfiles_gh_auth
-  changed_when: false
-  failed_when: false
-
-- name: Dotfiles | Wait for GitHub CLI login
-  ansible.builtin.pause:
-    prompt: "gh is not logged in. Run `gh auth login --hostname github.com --web` in another terminal, then press Enter"
-  when: dotfiles_gh_auth.rc != 0
-
-- name: Dotfiles | Verify GitHub CLI login
-  ansible.builtin.command: gh auth status --hostname github.com
-  changed_when: false
-  when: dotfiles_gh_auth.rc != 0
-
-# Lets git use the gh login for HTTPS clones of the private dotfiles repo, so no
-# token appears in the clone URL, the process arguments or .git/config.
-- name: Dotfiles | Use GitHub CLI as git credential helper
-  ansible.builtin.command: gh auth setup-git --hostname github.com
-  changed_when: true
-
 - name: Dotfiles | Clone Repository
   ansible.builtin.command: yadm clone -f "{{ dotfiles_clone_url }}"
   changed_when: true
