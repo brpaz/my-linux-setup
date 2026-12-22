@@ -4,7 +4,7 @@ collections:
     version: 14.0.1
 
   - name: community.docker
-    version: 5.4.1
+    version: 5.4.2
 
   - name: ansible.posix
     version: 2.2.2
