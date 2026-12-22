@@ -1,0 +1,6 @@
+---
+- name: Delta | Install
+  ansible.builtin.package:
+    name: git-delta
+    state: present
+  become: true

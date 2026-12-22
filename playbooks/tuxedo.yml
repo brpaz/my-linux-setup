@@ -293,7 +293,14 @@
     - { role: copier, tags: [copier, utilities] }
     - { role: tabctl, tags: [tabctl, utilities] }
     - { role: zoxide, tags: [zoxide] }
+    - { role: chezmoi, tags: [chezmoi, cli] }
     - { role: netscanner, tags: [netscanner, tui, utilities] }
+    - { role: blip, tags: [blip, tui, utilities, github] }
+    - { role: bandwhich, tags: [bandwhich, tui, utilities, github] }
+    - { role: trippy, tags: [trippy, tui, utilities, network, github] }
+    - { role: nmtui, tags: [nmtui, tui, utilities, network] }
+    - { role: wiremix, tags: [wiremix, tui, utilities, audio] }
+    - { role: delta, tags: [delta, tui, utilities, git] }
     - { role: zellij, tags: [zellij, tui, utilities, github] }
     - { role: yazi, tags: [yazi, tui, utilities] }
     - { role: yazi-extras, tags: [yazi-extras, tui, utilities] }

@@ -1,0 +1,37 @@
+---
+- name: Bandwhich | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: imsnif
+    repo: bandwhich
+    token: "{{ github_token }}"
+  register: bandwhich_release
+
+- name: Bandwhich | Download and extract archive
+  ansible.builtin.unarchive:
+    src: "https://github.com/imsnif/bandwhich/releases/download/{{ bandwhich_release.tag }}/bandwhich-{{ bandwhich_release.tag }}-x86_64-unknown-linux-musl.tar.gz"
+    dest: "{{ setup_dir }}"
+    remote_src: true
+    include: bandwhich
+  become: true
+
+- name: Bandwhich | Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/bandwhich"
+    dest: "{{ bin_dir }}/bandwhich"
+    mode: a+x
+    remote_src: true
+  become: true
+
+# Lets bandwhich sniff packets and map them to processes without sudo.
+- name: Bandwhich | Grant packet capture capabilities
+  community.general.capabilities:
+    path: "{{ bin_dir }}/bandwhich"
+    capability: "{{ item }}"
+    state: present
+  loop:
+    - cap_sys_ptrace+ep
+    - cap_dac_read_search+ep
+    - cap_net_raw+ep
+    - cap_net_admin+ep
+  become: true

@@ -1,0 +1,32 @@
+---
+- name: Trippy | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: fujiapple852
+    repo: trippy
+    token: "{{ github_token }}"
+  register: trippy_release
+
+- name: Trippy | Download and extract archive
+  ansible.builtin.unarchive:
+    src: "https://github.com/fujiapple852/trippy/releases/download/{{ trippy_release.tag }}/trippy-{{ trippy_release.tag }}-x86_64-unknown-linux-musl.tar.gz"
+    dest: "{{ setup_dir }}"
+    remote_src: true
+  become: true
+
+# The release ships the binary as `trip`.
+- name: Trippy | Install
+  ansible.builtin.copy:
+    src: "{{ setup_dir }}/trippy-{{ trippy_release.tag }}-x86_64-unknown-linux-musl/trip"
+    dest: "{{ bin_dir }}/trip"
+    mode: a+x
+    remote_src: true
+  become: true
+
+# Lets trip send ICMP/UDP probes without sudo.
+- name: Trippy | Grant raw socket capability
+  community.general.capabilities:
+    path: "{{ bin_dir }}/trip"
+    capability: cap_net_raw+ep
+    state: present
+  become: true

@@ -1,0 +1,6 @@
+---
+- name: Chezmoi | Install
+  ansible.builtin.package:
+    name: chezmoi
+    state: present
+  become: true

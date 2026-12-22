@@ -96,8 +96,10 @@
     - { role: btop, tags: [btop, cli] }
     - { role: meld, tags: [meld, cli] }
     - { role: zoxide, tags: [zoxide, cli] }
+    - { role: chezmoi, tags: [chezmoi, cli] }
     - { role: direnv, tags: [direnv, cli] }
     - { role: systemctl-tui, tags: [systemctl-tui, cli] }
+    - { role: blip, tags: [blip, cli, github] }
     - { role: yazi, tags: [yazi, cli] }
     - { role: jwt-tui, tags: [jwt-tui, dev] }
     - { role: dev-toolbox, tags: [dev-toolbox, dev] }

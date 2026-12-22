@@ -1,0 +1,16 @@
+---
+- name: Blip | Get latest release
+  community.general.github_release:
+    action: latest_release
+    user: picogeeks
+    repo: blip
+    token: "{{ github_token }}"
+  register: blip_release
+
+- name: Blip | Install
+  ansible.builtin.get_url:
+    url: "https://github.com/picogeeks/blip/releases/download/{{ blip_release.tag }}/blip-linux-x86_64"
+    checksum: "sha256:https://github.com/picogeeks/blip/releases/download/{{ blip_release.tag }}/SHA256SUMS"
+    dest: "{{ bin_dir }}/blip"
+    mode: a+x
+  become: true

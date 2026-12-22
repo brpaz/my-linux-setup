@@ -1,0 +1,6 @@
+---
+- name: Nmtui | Install
+  ansible.builtin.package:
+    name: NetworkManager-tui
+    state: present
+  become: true

@@ -1,0 +1,6 @@
+---
+- name: Wiremix | Install
+  ansible.builtin.package:
+    name: wiremix
+    state: present
+  become: true

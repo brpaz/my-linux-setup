@@ -313,6 +313,7 @@ I use ZSH shell with the following extras:
 * [zsh-you-should-use](https://github.com/MichaelAquilina/zsh-you-should-use) - ZSH plugin that reminds you to use existing aliases for commands you just typed.
 * [zelijj](https://zellij.dev/) - A terminal workspace with a focus on usability and accessibility.
 * [zoxide](https://github.com/ajeetdsouza/zoxide) -  A smarter cd command. Supports all major shells.
+* [chezmoi](https://www.chezmoi.io/) - Manage your dotfiles across multiple machines, securely.
 * [fzf-marks](https://github.com/urbainvaes/fzf-marks) - Plugin to manage bookmarks in bash and zsh
 * [fd](https://github.com/sharkdp/fd) - A simple, fast and user-friendly alternative to 'find'
 * [fzf](https://github.com/junegunn/fzf) -  A command-line fuzzy finder
@@ -458,8 +459,14 @@ I use ZSH shell with the following extras:
 - [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A TUI to explore and call OpenAPI/Swagger-defined endpoints from the terminal.
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl) - Lightweight brightness control tool.
 - [bluetuith](https://github.com/bluetuith-org/bluetuith) - A TUI Bluetooth connection manager.
+- [trippy](https://github.com/fujiapple852/trippy) - A network diagnostic tool combining traceroute and ping (binary: `trip`).
+- [nmtui](https://networkmanager.dev/docs/api/latest/nmtui.html) - NetworkManager text UI for connections and Wi-Fi.
+- [wiremix](https://github.com/tsowell/wiremix) - A TUI audio mixer for PipeWire.
+- [delta](https://github.com/dandavison/delta) - A syntax-highlighting pager for git, diff and grep output.
 - [hostkeep](https://github.com/volodymyr-malishevskyi/hostkeep) - TUI editor for /etc/hosts: toggle, group and edit host entries safely.
 - [netscanner](https://github.com/w-yv/netscanner) - A TUI network scanner: discover devices, ports, and services.
+- [blip](https://github.com/picogeeks/blip) - A lightweight internet speed test TUI and CLI, written in Rust.
+- [bandwhich](https://github.com/imsnif/bandwhich) - Terminal bandwidth utilization tool: per-process, connection and remote host.
 - [ouch](https://github.com/ouch-org/ouch) - Painless compression and decompression for the command line.
 - [systemctl-tui](https://github.com/rgwood/systemctl-tui) - A TUI for interacting with systemd services.
 
